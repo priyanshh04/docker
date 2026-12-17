@@ -1,0 +1,7 @@
+2026/12/07 11:39:27 [emerg] 12784#13140: invalid number of arguments in "root" directive in D:\.net docs\Docker\nginx-1.31.10/conf/nginx.conf:8
+2026/12/07 11:45:59 [error] 26828#24124: *1 CreateFile() "D:/.net docs/Docker/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "127.0.0.1:8081", referrer: "http://127.0.0.1:8081/index.html"
+2026/12/07 11:52:58 [notice] 14784#4588: signal process started
+2026/12/07 11:55:41 [error] 11008#23332: *5 CreateFile() "D:/.net docs/Docker/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "127.0.0.1:8090", referrer: "http://127.0.0.1:8090/index.html"
+2026/12/08 13:05:23 [notice] 24420#16880: signal process started
+2026/12/08 13:05:45 [error] 14676#22216: *4 CreateFile() "D:/.net docs/Docker/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "127.0.0.1", referrer: "http://127.0.0.1/index.html?utm_source=chatgpt.com"
+2026/12/08 13:08:19 [notice] 21572#22348: signal process started

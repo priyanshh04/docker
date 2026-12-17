@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# .NET build files
+bin/
+obj/
+*.dll
+*.pdb
+
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
