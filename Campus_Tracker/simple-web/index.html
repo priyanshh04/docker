@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Campus tasks</title>
+</head>
+<body>
+    <h1>Campus task board</h1>
+    <ul id="tasks"></ul>
+
+    <script>
+        async function load() {
+            const list = document.querySelector('#tasks');
+
+            try {
+                const res = await fetch('/api/tasks');
+
+                if (!res.ok)
+                    throw new Error('HTTP ' + res.status);
+
+                const tasks = await res.json();
+
+                for (const task of tasks) {
+                    const li = document.createElement('li');
+
+                    li.textContent = task.title + ' - ' +
+                        (task.isDone ? 'Done' : 'Pending');
+
+                    list.appendChild(li);
+                }
+            } catch (err) {
+                list.textContent =
+                    'Could not load tasks: ' + err.message;
+            }
+        }
+
+        load();
+    </script>
+</body>
+</html>
